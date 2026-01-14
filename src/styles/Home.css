@@ -1,0 +1,44 @@
+.home {
+  text-align: center;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.tile {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  font-size: 22px;
+  text-decoration: none;
+  color: #333;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.tile:hover {
+  background: #ffeaa7;
+}
+
+
+.subtitle {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.start-btn {
+  font-size: 22px;
+  padding: 20px 40px;
+  margin-top: 20px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #00c6ff, #f46b45);
+  color: white;
+}
+@media (max-width: 600px) {
+  .card {
+    margin: 10px;
+    font-size: 18px;
+  }
+}

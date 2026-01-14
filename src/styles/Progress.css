@@ -1,0 +1,13 @@
+.progress-container {
+  height: 15px;
+  background: #ddd;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #00c6ff, #f46b45);
+  border-radius: 10px;
+  transition: width 0.6s ease-in-out;
+}

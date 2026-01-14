@@ -1,0 +1,16 @@
+.avatar-img {
+  width: 200px;
+  margin: auto;
+  display: block;
+}
+
+.avatar .card {
+  font-size: 18px;
+  white-space: pre-line;
+}
+@media (max-width: 600px) {
+  .card {
+    margin: 10px;
+    font-size: 18px;
+  }
+}
