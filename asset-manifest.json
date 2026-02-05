@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/self-identity-app-for-autistic-kids/static/css/main.5012b05d.css",
-    "main.js": "/self-identity-app-for-autistic-kids/static/js/main.498cb772.js",
+    "main.css": "/self-identity-app-for-autistic-kids/static/css/main.65f8b1f2.css",
+    "main.js": "/self-identity-app-for-autistic-kids/static/js/main.1a47be11.js",
     "index.html": "/self-identity-app-for-autistic-kids/index.html",
-    "main.5012b05d.css.map": "/self-identity-app-for-autistic-kids/static/css/main.5012b05d.css.map",
-    "main.498cb772.js.map": "/self-identity-app-for-autistic-kids/static/js/main.498cb772.js.map"
+    "main.65f8b1f2.css.map": "/self-identity-app-for-autistic-kids/static/css/main.65f8b1f2.css.map",
+    "main.1a47be11.js.map": "/self-identity-app-for-autistic-kids/static/js/main.1a47be11.js.map"
   },
   "entrypoints": [
-    "static/css/main.5012b05d.css",
-    "static/js/main.498cb772.js"
+    "static/css/main.65f8b1f2.css",
+    "static/js/main.1a47be11.js"
   ]
 }
